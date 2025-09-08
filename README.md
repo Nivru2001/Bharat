@@ -1,2 +1,1 @@
-# Bharat
-Bharat Ki shan
+requirements.txt
